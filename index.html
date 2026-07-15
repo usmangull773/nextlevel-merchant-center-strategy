@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Level UK — Why Two Merchant Center Cleanups Already Failed</title>
+<style>
+  :root{
+    --bg:#161313; --card:#1d1c1c; --line:#2c2a2a; --green:#04a200; --green-tint:rgba(4,162,0,0.12);
+    --red:#e6483f; --red-tint:rgba(230,72,63,0.12); --amber:#d99a1f; --amber-tint:rgba(217,154,31,0.12);
+    --ink:#f2f1f1; --muted:#a8a5a5;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:Sora,Arial,Helvetica,sans-serif;background:var(--bg);color:#c4c4c4;}
+  h1,h2{font-family:"Chakra Petch",Sora,Arial,sans-serif;}
+  .wrap{max-width:880px;margin:0 auto;padding:0 0 60px;background:var(--bg);}
+
+  header{background:#000;padding:38px 42px 34px;position:relative;border-bottom:1px solid var(--line);}
+  header::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--green);}
+  header .eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--green);text-transform:uppercase;margin-bottom:14px;border:1px solid var(--green);border-radius:20px;padding:5px 14px;}
+  header h1{margin:0 0 12px;font-size:25px;font-weight:600;line-height:1.34;max-width:680px;color:var(--ink);}
+  header h1 b{color:var(--green);}
+  header p{margin:0;color:var(--muted);font-size:13.5px;max-width:620px;line-height:1.65;}
+
+  section{padding:32px 42px 6px;}
+  .sec-label{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+  .sec-num{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;border-radius:50%;background:var(--green-tint);color:var(--green);font-size:11.5px;font-weight:700;flex-shrink:0;border:1px solid var(--green);}
+  h2{font-size:16.5px;font-weight:600;margin:0;letter-spacing:.01em;color:var(--ink);}
+  p.body{font-size:13.5px;line-height:1.75;color:#b3b0b0;margin:8px 0 20px;}
+  p.body b{color:var(--ink);}
+
+  .risk-list{display:flex;flex-direction:column;gap:0;margin:16px 0 8px;border-top:1px solid var(--line);}
+  .risk-item{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);align-items:flex-start;}
+  .risk-tag{flex-shrink:0;width:78px;text-align:center;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:5px 0;border-radius:5px;}
+  .risk-tag.high{background:var(--red-tint);color:#ff8f88;border:1px solid var(--red);}
+  .risk-tag.mid{background:var(--amber-tint);color:#f0bc5c;border:1px solid var(--amber);}
+  .risk-tag.low{background:var(--green-tint);color:#5fe25a;border:1px solid var(--green);}
+  .risk-body .t{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:4px;}
+  .risk-body .d{font-size:12.5px;line-height:1.6;color:#a8a5a5;}
+
+  .note{background:var(--green-tint);border:1px solid var(--green);border-left:3px solid var(--green);border-radius:0 8px 8px 0;padding:14px 18px;font-size:12.5px;line-height:1.65;margin:18px 0 8px;color:#d7f5d5;}
+  .note b{color:var(--green);}
+  .note.warn{background:var(--red-tint);border:1px solid var(--red);border-left:3px solid var(--red);color:#ffd9d6;}
+  .note.warn b{color:#ff8f88;}
+
+  .country-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0 8px;}
+  .country-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;}
+  .country-card .l{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:7px;}
+  .country-card .v{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:5px;}
+  .country-card .s{font-size:11.5px;color:#a8a5a5;line-height:1.5;}
+
+  .plan-list{display:flex;flex-direction:column;gap:0;margin:16px 0 8px;border-top:1px solid var(--line);}
+  .plan-item{display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);}
+  .plan-chip{flex-shrink:0;width:30px;height:30px;border-radius:6px;background:var(--green-tint);color:var(--green);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;border:1px solid var(--green);}
+  .plan-body .t{font-size:13.5px;font-weight:600;color:var(--ink);margin-bottom:4px;}
+  .plan-body .d{font-size:12.5px;line-height:1.6;color:#a8a5a5;}
+
+  footer{padding:26px 42px 50px;color:var(--muted);font-size:12px;line-height:1.6;border-top:1px solid var(--line);margin:18px 42px 0;}
+  footer b{color:var(--ink);}
+  @media (max-width:700px){.country-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Checked your live site before writing this, not a template</div>
+  <h1>Why Two Merchant Center Cleanups Already <b>Failed</b>, And What Actually Fixes It</h1>
+  <p>GTM and GA4 are already installed correctly on nextleveluk.net, so tracking isn't the problem. The real issue is that your catalog mixes several very different policy-risk categories under one roof, and a feed built the same way for all of them will keep getting disapproved.</p>
+</header>
+
+<section>
+  <div class="sec-label"><span class="sec-num">1</span><h2>Your catalog isn't one product type, Google shouldn't treat it like one</h2></div>
+  <p class="body">Checked your live navigation and collections directly: Lightsabers, Swords, Cosplay, Replica Masks/Helmets, Replica Belts and Replica Guns are all separate menu categories for a reason, they carry completely different Shopping policy risk. Here's how each actually reads to Google's review team.</p>
+
+  <div class="risk-list">
+    <div class="risk-item">
+      <div class="risk-tag high">Highest risk</div>
+      <div class="risk-body"><div class="t">Replica Guns</div><div class="d">Imitation firearms sit under Google's most heavily restricted weapons policy. These need their own feed rule set, clear "replica/prop, not functional" labeling in title and description, and in some cases country-level exclusion rather than a blanket EU listing.</div></div>
+    </div>
+    <div class="risk-item">
+      <div class="risk-tag high">High risk</div>
+      <div class="risk-body"><div class="t">Metal-finish Swords (One Piece Katana, Wado Ichimonji)</div><div class="d">Realistic metal-look blades trigger the same review scrutiny as functional edged weapons even when they're cosplay-only. Description language and product images need to visibly signal cosplay/display use to survive manual review.</div></div>
+    </div>
+    <div class="risk-item">
+      <div class="risk-tag mid">Medium risk</div>
+      <div class="risk-body"><div class="t">Lightsabers</div><div class="d">Generally accepted as toy/prop items, but only if listings avoid "blade," "weapon," or combat-focused language. This is the category most likely to get disapproved by accident through careless copywriting rather than the product itself.</div></div>
+    </div>
+    <div class="risk-item">
+      <div class="risk-tag low">Low risk</div>
+      <div class="risk-body"><div class="t">Foam Props, Replica Masks, Replica Belts</div><div class="d">Foam and resin items (Thor's Hammer PU prop, Naruto masks) clear review easily and can carry the bulk of early feed volume while the higher-risk categories go through manual approval separately.</div></div>
+    </div>
+  </div>
+
+  <div class="note warn">Bundling all of this into one feed submission is very likely why the last two cleanups stalled, one disapproval on a Replica Gun or metal sword listing can trigger a review of the whole feed. Submitting risk tiers in separate batches means a hold on one category never blocks the rest of the catalog from going live.</div>
+</section>
+
+<section>
+  <div class="sec-label"><span class="sec-num">2</span><h2>The feed data itself needs work before policy even comes into it</h2></div>
+  <p class="body">Beyond approvals, the core feed optimisation asked for in this role, product types, Google product categories, GTINs and required attributes, is its own problem on a catalog like this.</p>
+
+  <div class="plan-list">
+    <div class="plan-item">
+      <div class="plan-chip">A</div>
+      <div class="plan-body"><div class="t">Google's own taxonomy has no clean category for "cosplay prop" or "replica collectible"</div><div class="d">Mapping a katana replica or lightsaber into the nearest real category (typically under Toys & Games or Costumes) rather than leaving it in a generic fallback is what actually drives Shopping ad relevance, separate from whether the listing gets approved at all.</div></div>
+    </div>
+    <div class="plan-item">
+      <div class="plan-chip">B</div>
+      <div class="plan-body"><div class="t">GTINs on replica and licensed items are usually missing, and that's fine if declared correctly</div><div class="d">Most of this catalog won't have manufacturer GTINs. The fix is setting identifier_exists to false correctly, not inventing GTINs or leaving the field blank, since a wrong GTIN is a policy violation in its own right and a common reason accounts stay stuck in review.</div></div>
+    </div>
+  </div>
+
+  <div class="note">This is worth calling out directly since simprosys and similar feed apps get the technical sync right but still leave category mapping and identifier fields wrong if nobody checks them by hand, item type by item type.</div>
+</section>
+
+<section>
+  <div class="sec-label"><span class="sec-num">3</span><h2>Multi-country isn't one feed duplicated five times</h2></div>
+  <p class="body">You ship to UK, US, Germany, France and other EU markets. Weapon-adjacent items are regulated very differently across those, so the feed needs country-level rules, not one feed pushed everywhere.</p>
+
+  <div class="country-grid">
+    <div class="country-card"><div class="l">Germany</div><div class="v">Strictest by far</div><div class="s">Imitation firearms and replica edged weapons face tighter import and advertising rules than UK/US. Replica Guns likely need exclusion or a heavily restricted DE feed variant.</div></div>
+    <div class="country-card"><div class="l">France</div><div class="v">Edged weapon sensitivity</div><div class="s">Metal-finish sword listings need extra care in copy and category mapping to avoid classification as a weapon rather than a collectible.</div></div>
+    <div class="country-card"><div class="l">UK / US</div><div class="v">Baseline market</div><div class="s">Most permissive of the five, but still the market your last two failed cleanups were built for and still couldn't get right.</div></div>
+    <div class="country-card"><div class="l">Other EU</div><div class="v">Case by case</div><div class="s">Rather than one EU feed, each additional market gets checked individually before Replica Guns or metal swords are added to it.</div></div>
+  </div>
+
+  <div class="note">Starting Germany and France with only the low and medium risk categories live, then adding Replica Guns and metal swords market by market once each is individually approved, is slower to launch but avoids the exact repeat disapproval cycle your last two contracts got stuck in.</div>
+</section>
+
+<section>
+  <div class="sec-label"><span class="sec-num">4</span><h2>What "clean enough to hand to a media buyer" actually looks like</h2></div>
+  <p class="body">You asked for a documented account a media buyer can pick up without cleanup. That means a written record per category, not just a working feed.</p>
+
+  <div class="plan-list">
+    <div class="plan-item">
+      <div class="plan-chip">01</div>
+      <div class="plan-body"><div class="t">One page per risk tier</div><div class="d">Which products are in it, what wording changes were made to survive review, and current approval status per country, so anyone taking this over can see why a listing is live or held without guessing.</div></div>
+    </div>
+    <div class="plan-item">
+      <div class="plan-chip">02</div>
+      <div class="plan-body"><div class="t">GTIN and attribute audit log</div><div class="d">Every product ID, category mapping and identifier decision recorded once, so it never needs to be re-investigated from scratch by whoever manages the account next.</div></div>
+    </div>
+    <div class="plan-item">
+      <div class="plan-chip">03</div>
+      <div class="plan-body"><div class="t">Disapproval response log</div><div class="d">Every policy disapproval and the exact fix that resolved it, kept as a running reference so the same issue doesn't get relitigated the next time a similar product is added.</div></div>
+    </div>
+  </div>
+
+  <div class="note">This is the piece that was missing both previous times, not just fixing the feed, but leaving behind a record of why it was fixed that way.</div>
+</section>
+
+<footer>
+  Prepared by <b>Usman</b>, Google Ads specialist, for the Google Merchant Centre Manager role at Next Level UK.
+</footer>
+
+</div>
+</body>
+</html>
